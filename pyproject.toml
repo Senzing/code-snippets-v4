@@ -33,14 +33,14 @@ all = [
 ]
 development = [
   "build==1.6.1",
-  "coverage==7.16.2",
+  "coverage==7.17.2",
   "cryptography==50.0.2",
   "psutil==7.2.2",
   "pytest-cov==7.1.0",
   "pytest-schema==0.1.2",
   "pytest==9.2.0",
   "twine==7.0.0",
-  "virtualenv==21.15.5",
+  "virtualenv==21.15.6",
   "wheel==0.48.0",
 ]
 lint = [
@@ -55,7 +55,7 @@ lint = [
 ]
 test = [
   "pytest==9.2.0",
-  "coverage==7.16.2",
+  "coverage==7.17.2",
 ]
 
 [tool.pytest.ini_options]
