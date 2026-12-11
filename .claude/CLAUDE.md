@@ -69,7 +69,7 @@ Checkstyle and SpotBugs available via Maven profiles:
 
 ```bash
 mvn -P checkstyle validate
-mvn -P spotbugs validate
+mvn -P spotbugs clean compile spotbugs:check
 ```
 
 ### C-sharp
