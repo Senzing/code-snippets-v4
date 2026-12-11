@@ -180,7 +180,7 @@
                 <id>verify</id>
                 <phase>verify</phase>
                 <configuration>
-                  <failOnError>false</failOnError>
+                  <failThreshold>High</failThreshold>
                 </configuration>
                 <goals>
                   <goal>check</goal>
